@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compliance Software | The Commons Agency</title>
+<meta name="description" content="Regulatory research engines, deterministic Part 58 review pipelines, and HUD planning drafting systems built and operated by The Commons Agency.">
+<link rel="icon" href="assets/img/logo-navy.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo-navy.png" alt="">
+      <span class="brand-name">The Commons Agency</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="navlinks">Menu</button>
+    <div class="nav-links" id="navlinks">
+      <a href="environmental.html">Environmental Review</a>
+      <a href="data.html">Compliance Data</a>
+      <a href="tools.html" class="current">Software</a>
+      <a href="about.html">About</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="page-head-bg"><img src="assets/img/development.jpg" alt=""></div>
+  <div class="wrap">
+    <p class="eyebrow on-dark">Compliance Software</p>
+    <h1>The regulation decides. The software shows its work.</h1>
+    <p>
+      Four systems, built in-house, that carry the parts of HUD compliance a
+      person should not be doing from memory.
+    </p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap-narrow">
+    <p class="eyebrow">The Principle</p>
+    <h2>Retrieval, not recall.</h2>
+    <div class="rule"></div>
+    <p style="margin-top:26px">
+      There is a version of "AI for compliance" that amounts to asking a chatbot
+      what it remembers about 24 CFR. That is how you end up citing a waiver that
+      was superseded two notices ago.
+    </p>
+    <p>
+      Our systems are built the other way around. Every answer is grounded in
+      retrieved source text — the eCFR, the Federal Register, HUD policy
+      bulletins — and every claim carries a pinpoint citation back to it. Where a
+      determination is genuinely rule-based, no language model touches it at all:
+      the regulation is encoded as testable conditions, and the output is the
+      same every time for the same facts.
+    </p>
+    <p>
+      That distinction matters when a monitor asks how you arrived at a
+      determination. "The model said so" is not an answer. "§58.35(a)(3)(i),
+      here is the screening data, here is the finding" is.
+    </p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="section-intro">
+      <p class="eyebrow">Public Tools</p>
+      <h2>Open to anyone working a HUD grant.</h2>
+      <div class="rule"></div>
+      <p style="margin-top:24px">
+        These are free to use. No account, no gate. They exist because the
+        questions they answer come up constantly and the sources are public.
+      </p>
+    </div>
+
+    <div class="grid grid-2">
+      <article class="card">
+        <span class="badge green">Live</span>
+        <h3>CDBG-DR Navigator</h3>
+        <p class="role">Disaster recovery · allocation-aware</p>
+        <p>
+          CDBG-DR has no standing program regulations. Every allocation-dependent
+          answer flows through a chain: the public law that appropriated the
+          money, the allocation notice, later waivers and corrections, the
+          governing framework baseline, and only then 24 CFR.
+        </p>
+        <p>
+          The Navigator resolves which framework governs your grant before it
+          answers, and labels the authority behind every statement — statute,
+          notice, guidance, or practice — so binding requirements never get
+          blurred with recommendations.
+        </p>
+        <ul class="ticks">
+          <li>Universal Notice, Consolidated Notice, and legacy FRN frameworks</li>
+          <li>Pinpoint citations with supersession flags</li>
+          <li>Duplication of benefits calculator</li>
+          <li>Environmental review level-of-review screener</li>
+          <li>Procurement checklist and action plan timeline</li>
+        </ul>
+        <a class="arrow-link" href="https://cdbg-dr-navigator-production.up.railway.app/ask" target="_blank" rel="noopener">Open the Navigator</a>
+      </article>
+
+      <article class="card">
+        <span class="badge green">Live</span>
+        <h3>CPD Navigator</h3>
+        <p class="role">CPD programs · regulations and guidance</p>
+        <p>
+          The same retrieval architecture aimed at the wider CPD regulatory
+          corpus. Program regulations and CPD notices are held in separate tiers,
+          so interpretive guidance is never returned to you dressed as a binding
+          requirement.
+        </p>
+        <p>
+          Useful when the question is "what does the rule actually say," and the
+          honest answer requires reading three documents that cite each other.
+        </p>
+        <ul class="ticks">
+          <li>Regulations and guidance separated by authority tier</li>
+          <li>Cited, streaming answers</li>
+          <li>Weekly corpus refresh as new notices publish</li>
+        </ul>
+        <a class="arrow-link" href="https://cpd-navigator-production.up.railway.app/ask" target="_blank" rel="noopener">Open the Navigator</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-intro">
+      <p class="eyebrow">Engagement Systems</p>
+      <h2>What runs behind a client deliverable.</h2>
+      <div class="rule"></div>
+    </div>
+
+    <div class="grid grid-2">
+      <article class="card">
+        <span class="badge navy">In service</span>
+        <h3>Part 58 Review Pipeline</h3>
+        <p class="role">Environmental review · deterministic</p>
+        <p>
+          Level-of-review logic under §58.34 and §58.35 is encoded as data —
+          categories with testable conditions — rather than as prose a reviewer
+          has to interpret under deadline. The engine returns a determination and
+          the specific condition that produced it.
+        </p>
+        <ul class="ticks">
+          <li>Screening against eleven live federal data sources</li>
+          <li>Floodplain, wetland, historic, species, noise, and contamination findings</li>
+          <li>SHPO consultation package assembled to state requirements</li>
+          <li>HUD form 7015.15 populated from the review record</li>
+          <li>Environmental Review Record compiled as a single document</li>
+          <li>No language model in the determination path</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <span class="badge navy">In service</span>
+        <h3>Consolidated Planning Suite</h3>
+        <p class="role">ConPlan · Annual Action Plan · CAPER</p>
+        <p>
+          One jurisdiction data layer feeding the whole five-year cycle. Census,
+          CHAS, and HMDA figures are pulled live rather than transcribed, charted
+          on the way through, and carried forward so the CAPER measures the goals
+          the ConPlan actually set.
+        </p>
+        <ul class="ticks">
+          <li>Housing needs and market analysis sections drafted from live data</li>
+          <li>LMI, minority, and R/ECAP concentration maps generated from HUD and Census layers</li>
+          <li>Cost burden by tenure and income from CHAS directly</li>
+          <li>Section-level human review and approval gates</li>
+          <li>Print-ready plan document export</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="navy">
+  <div class="wrap-narrow">
+    <p class="eyebrow on-dark">A Note on Judgment</p>
+    <h2>None of this replaces a reviewer.</h2>
+    <p style="margin-top:26px">
+      Software is good at the parts of compliance that are mechanical: pulling
+      the right table, checking the right layer, assembling the right package,
+      never forgetting the noise analysis. It is not good at deciding whether an
+      effect determination is defensible, or whether a priority need survives
+      contact with a city council.
+    </p>
+    <p>
+      Every system here has human approval gates at the points where judgment is
+      required, and every one of them is designed to show its work rather than
+      hand down a conclusion. The tooling makes the record better and the
+      turnaround shorter. A person still signs it.
+    </p>
+    <div class="btn-row">
+      <a class="btn btn-ghost" href="index.html#contact">Talk to us about a project</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="brand">
+        <img src="assets/img/logo-white.png" alt="">
+        <span class="brand-name">The Commons Agency</span>
+      </div>
+      <p>Bridging the gap between regulation and reality.</p>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <a href="environmental.html">Environmental Review</a>
+      <a href="data.html">Compliance Data</a>
+      <a href="tools.html">Software</a>
+    </div>
+    <div>
+      <h4>Firm</h4>
+      <a href="about.html">About</a>
+      <a href="index.html#philosophy">Philosophy</a>
+      <a href="mailto:hello@commonsagency.co">hello@commonsagency.co</a>
+    </div>
+  </div>
+  <div class="footer-base">
+    <span>&copy; 2026 The Commons Agency. All rights reserved.</span>
+    <span>Information on this site is general and is not legal advice.</span>
+  </div>
+</footer>
+
+<script>
+  var t = document.querySelector('.nav-toggle'), l = document.getElementById('navlinks');
+  t.addEventListener('click', function () {
+    var open = l.classList.toggle('open');
+    t.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+</script>
+</body>
+</html>
